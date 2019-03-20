@@ -1,1 +1,0 @@
-[README.md](https://github.com/avshatalov48/bx.exam2/blob/master/README.md)
